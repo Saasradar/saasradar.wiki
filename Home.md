@@ -1,0 +1,1 @@
+Bienvenido a la wiki de [Saasradar](https://saasradar.net/), la web sobre software y actualidad SaaS. 
